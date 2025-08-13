@@ -1,0 +1,15 @@
+.red-text{
+    color: red;
+}
+.blue-text{
+    color: blue;
+}
+#main{
+    color: green;
+}
+p[draggable="true"]{
+    color :red;
+}
+*{
+    color: yellow;
+}
